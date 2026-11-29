@@ -1,6 +1,6 @@
 # StangChex
 
-Mobile-first SN95 Mustang Command Center for the 1998 GT (VIN 1FAFP42X3WF215150, K6 Atlantic Blue Metallic).
+Mobile-first SN95 Mustang Command Center for a 1998 GT (K6 Atlantic Blue Metallic).
 
 ## Features
 - 3D visualizer (higher-poly Mustang GLB + clearcoat paint)
